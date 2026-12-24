@@ -47,3 +47,19 @@
 .import pokeapi/data/v2/csv/berries.csv raw_berries
 -- genders
 .import pokeapi/data/v2/csv/genders.csv raw_genders
+-- display names (filter to English, local_language_id = 9, when cleaning)
+.import pokeapi/data/v2/csv/type_names.csv raw_type_names
+.import pokeapi/data/v2/csv/pokemon_species_names.csv raw_pokemon_species_names
+.import pokeapi/data/v2/csv/ability_names.csv raw_ability_names
+.import pokeapi/data/v2/csv/move_names.csv raw_move_names
+.import pokeapi/data/v2/csv/nature_names.csv raw_nature_names
+.import pokeapi/data/v2/csv/item_names.csv raw_item_names
+-- move effect descriptions
+.import pokeapi/data/v2/csv/move_effect_prose.csv raw_move_effect_prose
+-- learnsets
+.import pokeapi/data/v2/csv/pokemon_moves.csv raw_pokemon_moves
+.import pokeapi/data/v2/csv/pokemon_move_methods.csv raw_pokemon_move_methods
+-- TMs / HMs
+.import pokeapi/data/v2/csv/machines.csv raw_machines
+-- fling effects
+.import pokeapi/data/v2/csv/item_fling_effects.csv raw_item_fling_effects
