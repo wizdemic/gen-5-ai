@@ -1,4 +1,5 @@
 pokeapi/
+data/
 *.class
 target/
 build/
