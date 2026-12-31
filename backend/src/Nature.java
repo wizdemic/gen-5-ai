@@ -29,7 +29,7 @@ public enum Nature {
     TIMID(StatType.SPEED, StatType.ATTACK);
 
     private final StatType statRaised;
-    private StatType statLowered;
+    private final StatType statLowered;
 
     Nature(StatType statRaised, StatType statLowered) {
         this.statRaised = statRaised;
@@ -43,5 +43,12 @@ public enum Nature {
     private StatType getStatLowered() {
         return this.statLowered;
     }
+
+    public int apply(StatType stat, int value) {
+    if (statRaised == statLowered) return value;     // neutral nature
+    if (stat == statRaised)  return value * 110 / 100;
+    if (stat == statLowered) return value * 90 / 100;
+    return value;
+}
 
 }
