@@ -157,17 +157,4 @@ public enum Type {
         TYPECHART[attacker.ordinal()][defender.ordinal()] = factor;
     }
 
-    public static void main(String[] args) {
-        int ordinalNumber = 0;
-        for (int[] row : TYPECHART) {
-            System.out.print(ordinalNumber + ": ");
-            for (int i : row) {
-                System.out.print(i);
-                System.out.print(" ");
-            }
-            System.out.println();
-            ordinalNumber++;
-        }
-    }
-
 }
